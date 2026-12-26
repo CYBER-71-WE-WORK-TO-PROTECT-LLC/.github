@@ -32,6 +32,7 @@ We provide independent assistance through authorized channels. Recovery outcomes
 | Support | [CYBER 71 Support Center](https://apps.cyber71.us/support) |
 | Android | [Cyber 71 – Meta Accounts](https://play.google.com/store/apps/details?id=app.cyber71.us) |
 | Facebook | [CYBER 71 Global](https://www.facebook.com/cyber71globalverified/) |
+| Company wiki | [CYBER 71 wiki](https://github.com/CYBER-71-WE-WORK-TO-PROTECT-LLC/.github/wiki) |
 | Business email | [info@cyber71.us](mailto:info@cyber71.us) |
 
 Android availability may depend on the current Google Play release and testing status.
@@ -42,6 +43,7 @@ Android availability may depend on the current Google Play release and testing s
 | --- | --- |
 | Legal name | CYBER 71 WE WORK TO PROTECT LLC |
 | Jurisdiction | Wyoming, United States of America |
+| Founder and owner | [Imran Ahmed Moshio](https://github.com/CYBER-71-WE-WORK-TO-PROTECT-LLC/.github/wiki/Founder) |
 | Entity type | Limited Liability Company |
 | Formation date | November 25, 2026 |
 | Wyoming filing ID | `2026-002144512` |
